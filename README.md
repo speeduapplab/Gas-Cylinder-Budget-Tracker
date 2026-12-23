@@ -1,7 +1,7 @@
 ## Gas Cylinder & Budget Tracker
 
 A clean, lightweight, offline-first Android app built to track cooking gas cylinder usage, cylinder inventory (Full vs. Empty), low-gas alerts, and monthly gas expenses.
-Developed by speedu app lab®
+Developed by speedu app lab
 ## Screenshots
 <p align="center">
   <img width="155" alt="WhatsApp Image 2026-12-23 at 1 15 00 PM" src="https://github.com/user-attachments/assets/8ada782d-29b2-4bb4-b2ba-511492941416" />
@@ -48,4 +48,4 @@ Key Features
 ### Privacy
 
 Gas Cylinder & Budget Tracker works completely offline. Your cylinder dates, consumer account number, and budget records are stored strictly on your phone and are never uploaded to any external server.
-© 2026 speedu app lab®. All rights reserved.
+© 2026 speedu app lab. All rights reserved.
