@@ -4,11 +4,13 @@ Gas Cylinder-Budget Tracker
 A clean, lightweight, offline-first Android app built to track cooking gas cylinder usage, cylinder inventory (Full vs. Empty), low-gas alerts, and monthly gas expenses.
 Developed by speedu app lab®
 ## Screenshots
-<img width="712" height="1457" alt="WhatsApp Image 2026-12-23 at 1 15 00 PM" src="https://github.com/user-attachments/assets/db70b103-6629-4c7f-bde2-d4e037efb96a" />
-<img width="712" height="1436" alt="WhatsApp Image 2026-12-23 at 12 52 00 PM (3)" src="https://github.com/user-attachments/assets/9da25db9-0e53-41a4-8628-dd70cf364f42" />
-<img width="712" height="1463" alt="WhatsApp Image 2026-12-23 at 12 52 00 PM" src="https://github.com/user-attachments/assets/b389330e-986c-4186-b1d7-75ba83a7800c" />
-<img width="712" height="1471" alt="WhatsApp Image 2026-12-23 at 12 52 00 PM (2)" src="https://github.com/user-attachments/assets/8d783485-130f-4dda-9a7c-4bec7da02e87" />
-<img width="712" height="1473" alt="WhatsApp Image 2026-12-23 at 12 52 00 PM (1)" src="https://github.com/user-attachments/assets/3b84c8c2-b8ea-4861-a06b-5321a526d606" />
+<p align="center">
+  <img width="155" alt="WhatsApp Image 2026-12-23 at 1 15 00 PM" src="https://github.com/user-attachments/assets/8ada782d-29b2-4bb4-b2ba-511492941416" />
+<img width="155" alt="WhatsApp Image 2026-12-23 at 12 52 00 PM (3)" src="https://github.com/user-attachments/assets/7d99476b-0e56-49fd-a205-e427641dc1e0" />
+<img width="155" alt="WhatsApp Image 2026-12-23 at 12 52 00 PM" src="https://github.com/user-attachments/assets/b72e75b7-c1d7-4a1f-8593-251dfee8e6ab" />
+<img width="155" alt="WhatsApp Image 2026-12-23 at 12 52 00 PM (1)" src="https://github.com/user-attachments/assets/f812f778-f198-4d4d-89a6-3b6bf928a7ed" />
+<img width="155" alt="WhatsApp Image 2026-12-23 at 12 52 00 PM (2)" src="https://github.com/user-attachments/assets/0618afbc-c6aa-4a22-900e-56684bbcb199" />
+</p>
 
 Key Features
 
