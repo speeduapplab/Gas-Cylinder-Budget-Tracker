@@ -6,9 +6,9 @@ Developed by speedu app lab®
 ## Screenshots
 <p align="center">
   <img width="155" alt="WhatsApp Image 2026-12-23 at 1 15 00 PM" src="https://github.com/user-attachments/assets/8ada782d-29b2-4bb4-b2ba-511492941416" />
-<img width="155" alt="WhatsApp Image 2026-12-23 at 12 52 00 PM (3)" src="https://github.com/user-attachments/assets/7d99476b-0e56-49fd-a205-e427641dc1e0" />
-<img width="155" alt="WhatsApp Image 2026-12-23 at 12 52 00 PM" src="https://github.com/user-attachments/assets/b72e75b7-c1d7-4a1f-8593-251dfee8e6ab" />
-<img width="155" alt="WhatsApp Image 2026-12-23 at 12 52 00 PM (1)" src="https://github.com/user-attachments/assets/f812f778-f198-4d4d-89a6-3b6bf928a7ed" />
+<img width="155" alt="WhatsApp Image 2026-12-23 at 2 43 11 PM (2)" src="https://github.com/user-attachments/assets/5d4791c6-50a4-4292-acfa-5db9d4d0ade8" />
+<img width="155" alt="WhatsApp Image 2026-12-23 at 2 43 11 PM (1)" src="https://github.com/user-attachments/assets/43517071-c1bd-4859-a834-5460554d34b8" />
+<img width="155" alt="WhatsApp Image 2026-12-23 at 2 43 11 PM" src="https://github.com/user-attachments/assets/43a39fe0-dcde-41a7-a6a1-4bd93ef870c6" />
 <img width="155" alt="WhatsApp Image 2026-12-23 at 12 52 00 PM (2)" src="https://github.com/user-attachments/assets/0618afbc-c6aa-4a22-900e-56684bbcb199" />
 </p>
 
