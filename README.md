@@ -41,7 +41,7 @@ Key Features
 ### Download & Installation
 
 1. Go to the Releases section of this repository.
-2. Download the latest app-release.apk file onto your Android device.
+2. Download the latest GasTracker.apk file onto your Android device.
 3. Open the downloaded file and allow Install from unknown sources if prompted by Android.
 (Note: Because this app is distributed directly via GitHub rather than Google Play, Google Play Protect may display a standard "Unrecognized app" prompt—tap More details > Install anyway.)
 
