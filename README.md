@@ -4,7 +4,7 @@ A clean, lightweight, offline-first Android app built to track cooking gas cylin
 Developed by speedu app lab
 ## Screenshots
 <p align="center">
-  <img width="155" alt="WhatsApp Image 2026-12-23 at 1 15 00 PM" src="https://github.com/user-attachments/assets/8ada782d-29b2-4bb4-b2ba-511492941416" />
+  <img width="155" alt="WhatsApp Image 2026-12-24 at 9 38 11 AM" src="https://github.com/user-attachments/assets/1c14d838-f7ab-4695-915d-b4b160e932a5" />
 <img width="155" alt="WhatsApp Image 2026-12-23 at 2 43 11 PM (2)" src="https://github.com/user-attachments/assets/5d4791c6-50a4-4292-acfa-5db9d4d0ade8" />
 <img width="155" alt="WhatsApp Image 2026-12-23 at 2 43 11 PM (1)" src="https://github.com/user-attachments/assets/43517071-c1bd-4859-a834-5460554d34b8" />
 <img width="155" alt="WhatsApp Image 2026-12-23 at 2 43 11 PM" src="https://github.com/user-attachments/assets/43a39fe0-dcde-41a7-a6a1-4bd93ef870c6" />
